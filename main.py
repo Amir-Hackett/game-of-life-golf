@@ -1,3 +1,3 @@
-import glob;f,=glob.glob('/input/*');l,*g=open(f);w=len(g[0]);s=''.join(g)
-for _ in range(int(l.split()[-1])):r='.'*w+s;s=''.join(c if c<'#'else'.#'[(r[i:i+3]+r[i+w:i+w+3]+r[i+w+w:i+w+w+3]).count('#')-3in(0,c<'.')]for i,c in enumerate(s,-1))
-open(f.replace('in','out'),'w').write(s)
+import glob;c,=glob.glob('/input/*');a,*b=open(c);v=len(b[0]);r=''.join(b);
+for i in range(int(a.split()[-1])):s=v*'.'+r;r=''.join(('.#'[(s[i:i+3]+s[i+v:i+v+3]+s[i+v+v:i+v+v+3]).count('#')-3in(0,n<'.')],n)[n<'#']for i,n in enumerate(r,-1))
+open(c.replace('in','out'),'w').write(r)
